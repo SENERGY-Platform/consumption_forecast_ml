@@ -4,6 +4,9 @@ LABEL org.opencontainers.image.source=https://github.com/SENERGY-Platform/consum
 WORKDIR /usr/src/app
 ENV UV_COMPILE_BYTECODE=1
 ENV UV_LINK_MODE=copy
+# Ray uploads the working directory to the workers. A virtualenv inside it travels along and
+# is rebuilt there over the uploaded copy, which left a broken pandas on some workers.
+ENV UV_PROJECT_ENVIRONMENT=/opt/venv
 # operator-lib is installed from its git repository.
 RUN apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/*
 COPY pyproject.toml uv.lock ./
