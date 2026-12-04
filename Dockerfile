@@ -7,6 +7,8 @@ ENV UV_LINK_MODE=copy
 # Ray uploads the working directory to the workers. A virtualenv inside it travels along and
 # is rebuilt there over the uploaded copy, which left a broken pandas on some workers.
 ENV UV_PROJECT_ENVIRONMENT=/opt/venv
+# Without this, Ray's uv hook starts workers with the driver's patch version, which the cluster image lacks.
+ENV UV_PYTHON=3.10
 # operator-lib is installed from its git repository.
 RUN apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/*
 COPY pyproject.toml uv.lock ./
