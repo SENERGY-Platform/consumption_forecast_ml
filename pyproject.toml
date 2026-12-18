@@ -3,13 +3,13 @@ name = "analytics-operator-consumption-forecasting-ml"
 version = "0.0.1"
 requires-python = "==3.10.*"
 dependencies = [
-  "torch==2.11.0",
+  "torch==2.14.1",
   "ray[client,train]==2.60.1",
-  "tqdm==4.67.3", # better progress bars
+  "tqdm==4.70.1", # better progress bars
   "operator-lib @ git+https://github.com/SENERGY-Platform/analytics-operator-lib-python.git@v1.16.0",
-  "darts==0.44.1",
-  "pytorch-lightning==2.5.2",
-  "prophet>=1.1.1"
+  "darts==0.47.0",
+  "pytorch-lightning==2.6.6",
+  "prophet>=1.6.0"
 ]
 
 [tool.uv]
