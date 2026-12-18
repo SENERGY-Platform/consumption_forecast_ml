@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.10.*"
 resolution-markers = [
     "sys_platform != 'darwin'",
@@ -1200,7 +1200,7 @@ wheels = [
 
 [[package]]
 name = "pyod"
-version = "3.5.2"
+version = "3.6.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "joblib" },
@@ -1210,9 +1210,9 @@ dependencies = [
     { name = "scikit-learn" },
     { name = "scipy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/04/af/f72d714318549fb3495605735679f01d58b9d669b8f42c3963d09dcf9962/pyod-3.5.2.tar.gz", hash = "sha256:4736e8ffc98dd39d7a1e3225c83332ddf28e27ba4adea152ff736bf9bb363f1f", size = 334455, upload-time = "2026-05-19T01:12:36.468Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e7/fa/e4cdc9ff3c64ff5cd8bc3a98fe0bbd9890a5cc98fa448069d594227668e2/pyod-3.6.2.tar.gz", hash = "sha256:b6c660a0878bfab357d617ef72ea3d79cf695ed7545fa326b7ae2b520acfab83", size = 347385, upload-time = "2026-07-20T04:11:09.08Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/78/85/087a7cc714ba8ad903120735cd2709178850cffee1ae0a385b3dc9300e54/pyod-3.5.2-py3-none-any.whl", hash = "sha256:afa6d3a0b3b8663502bb26831df681224ba582879e8eb87dd27159a0b8392097", size = 396046, upload-time = "2026-05-19T01:12:34.633Z" },
+    { url = "https://files.pythonhosted.org/packages/5e/6e/48111e0e8756f24dca0e255971734ea18a4905b0e0b66c0452452e3563d5/pyod-3.6.2-py3-none-any.whl", hash = "sha256:029e1558d7120df4aab457cbf9acadbd7de95ed3fa9b14d43c5e45ca53530561", size = 412187, upload-time = "2026-07-20T04:11:06.845Z" },
 ]
 
 [[package]]
@@ -1596,13 +1596,13 @@ resolution-markers = [
     "sys_platform == 'darwin'",
 ]
 dependencies = [
-    { name = "filelock", marker = "sys_platform == 'darwin'" },
-    { name = "fsspec", marker = "sys_platform == 'darwin'" },
-    { name = "jinja2", marker = "sys_platform == 'darwin'" },
-    { name = "networkx", marker = "sys_platform == 'darwin'" },
-    { name = "setuptools", marker = "sys_platform == 'darwin'" },
-    { name = "sympy", marker = "sys_platform == 'darwin'" },
-    { name = "typing-extensions", marker = "sys_platform == 'darwin'" },
+    { name = "filelock" },
+    { name = "fsspec" },
+    { name = "jinja2" },
+    { name = "networkx" },
+    { name = "setuptools" },
+    { name = "sympy" },
+    { name = "typing-extensions" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/ac/f2/c1690994afe461aae2d0cac62251e6802a703dec0a6c549c02ecd0de92a9/torch-2.11.0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:2c0d7fcfbc0c4e8bb5ebc3907cbc0c6a0da1b8f82b1fc6e14e914fa0b9baf74e", size = 80526521, upload-time = "2026-03-23T18:12:06.86Z" },
@@ -1616,13 +1616,13 @@ resolution-markers = [
     "sys_platform != 'darwin'",
 ]
 dependencies = [
-    { name = "filelock", marker = "sys_platform != 'darwin'" },
-    { name = "fsspec", marker = "sys_platform != 'darwin'" },
-    { name = "jinja2", marker = "sys_platform != 'darwin'" },
-    { name = "networkx", marker = "sys_platform != 'darwin'" },
-    { name = "setuptools", marker = "sys_platform != 'darwin'" },
-    { name = "sympy", marker = "sys_platform != 'darwin'" },
-    { name = "typing-extensions", marker = "sys_platform != 'darwin'" },
+    { name = "filelock" },
+    { name = "fsspec" },
+    { name = "jinja2" },
+    { name = "networkx" },
+    { name = "setuptools" },
+    { name = "sympy" },
+    { name = "typing-extensions" },
 ]
 wheels = [
     { url = "https://download-r2.pytorch.org/whl/cpu/torch-2.11.0%2Bcpu-cp310-cp310-linux_s390x.whl", hash = "sha256:3d8a7789e61dbf11f8922672c43354614b9b0debd40899c0a94f1ad9e0bd6bd9", upload-time = "2026-04-27T21:55:13Z" },
