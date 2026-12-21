@@ -1,4 +1,4 @@
-FROM python:3.10.20-slim
+FROM python:3.15.2-slim
 COPY --from=ghcr.io/astral-sh/uv:0.11.16 /uv /uvx /bin/
 LABEL org.opencontainers.image.source=https://github.com/SENERGY-Platform/consumption_forecast_ml
 WORKDIR /usr/src/app
